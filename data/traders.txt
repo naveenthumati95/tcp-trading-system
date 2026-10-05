@@ -1,0 +1,11 @@
+# traders.txt - Trader credential file
+#
+# Format: <Trader_ID (string)> <Password (string)> <Trader_Code (int 1-5)>
+# The server will read this file on startup to authorize incoming clients.
+# Empty lines or lines starting with '#' are gracefully ignored.
+#
+alice pass_alice 1
+bob pass_bob 2
+charlie pass_charlie 3
+diana pass_diana 4
+eve pass_eve 5

@@ -1,0 +1,16 @@
+# items.txt - Trading Asset List
+#
+# Format: <Item_Code (int 1-10)> <Item_Name (string)>
+# The client loads this file to display readable asset names in the UI.
+# Empty lines or lines starting with '#' are gracefully ignored.
+#
+1 Wheat
+2 Rice
+3 Coffee
+4 Sugar
+5 Gold
+6 Silver
+7 Copper
+8 Crude_Oil
+9 Natural_Gas
+10 Cotton
